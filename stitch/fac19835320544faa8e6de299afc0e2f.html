@@ -1,0 +1,38 @@
+# Sayac-75445 — Urun Gereksinimleri Dokumani (PRD)
+
+## 1. Genel Bakis
+Sayac-75445, kullanicilarin sayisal degerleri artirma, azaltma ve sifirlama islemlerini gerceklestirebilecekleri basit ve modern bir web sayaci uygulamasidir. Uygulama tarayicida localStorage ile veri kaliciligi saglar. Turkce arayuz ile yerel kullanicilara dogal ve akici bir deneyim sunar.
+
+## 2. Hedefler
+- **Artirim/Azaltim/Sifirla**: Kullanici sayiyi kolayca artirabilir, azaltabilir ve sifirlayabilir.
+- **Veri Kaliciligi**: localStorage ile sayac degeri tarayicida saklanir, sayfa yenilense bile korunur.
+- **WCAG 2.1 AA Erisilebilirlik**: Klavye navigasyonu, ekran okuyucu destegi, yeterli kontrast orani.
+- **Mobil Uyuluk**: 320px'ten 1920px'e kadar tum ekran boyutlarinda duzgun calisir.
+- **Minimal Tasarim**: Sade ve temiz gorunum, kullanim kolayligi.
+
+## 3. Tech Stack
+React 18, Vite, TypeScript, Tailwind CSS, Lucide React. Fonts: Inter & Space Grotesk.
+
+## 4. Fonksiyonel Gereksinimler
+- **Artir butonu**: "Arttir"
+- **Azalt butonu**: "Azalt"
+- **Sifirla butonu**: "Sifirla"
+- **Gosterim**: Buyuk font, aria-live="polite".
+
+## 6. UI/UX Gereksinimleri
+- **Background**: #1a1a2e
+- **Surface**: #16213e
+- **Primary**: #e94560
+- **Secondary/Success**: #0f9b6e
+- **Text**: #ffffff
+- **Text Muted**: #a0a0a0
+- **Border**: #2d2d44
+
+- **Sayac Degeri**: Space Grotesk, 96px, 700.
+- **Baslik**: Space Grotesk, 24px, 600.
+- **Buton**: Inter, 18px, 500.
+
+## 10. Ekranlar
+1. Ana Sayac Ekrani (Main)
+2. Mobil Uyumlu Duzen (Responsive 320px-480px)
+3. Bos Durum (Initial 0 state)
